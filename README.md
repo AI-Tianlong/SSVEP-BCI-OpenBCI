@@ -50,6 +50,11 @@
 敬请期待后续更新
 ## 更新小记
 ⭐ state  
-<img src='https://starchart.cc/AI-Tianlong/SSVEP-BCI-OpenBCI.svg' width='70%'/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="https://api.star-history.com/svg?repos=AI-Tianlong/SSVEP-BCI-OpenBCI&amp;type=Date&amp;theme=dark">
+  <img src="https://api.star-history.com/svg?repos=AI-Tianlong/SSVEP-BCI-OpenBCI&amp;type=Date"
+       alt="SSVEP-BCI-OpenBCI Star 增长趋势" width="70%">
+</picture>
 
 (感谢各位对本工作的兴趣与肯定)
